@@ -1,2 +1,3 @@
 # IT114L---CIS201---new
-programmig bums
+Hello, I am Justine Kyle Pagdonsolan.
+I love programming and I think that IT114L will be fun.
